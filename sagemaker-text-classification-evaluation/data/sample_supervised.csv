@@ -1,0 +1,175 @@
+text,label
+"This movie was absolutely fantastic! Great acting and storyline.",LABEL_1
+"Terrible film. Waste of time and money.",LABEL_0
+"The product quality exceeded my expectations. Highly recommend!",LABEL_1
+"Poor customer service and defective item. Very disappointed.",LABEL_0
+"Amazing restaurant with delicious food and friendly staff.",LABEL_1
+"Food was cold and service was slow. Won't be back.",LABEL_0
+"Best purchase I've made this year. Works perfectly!",LABEL_1
+"Broke after one week. Complete garbage.",LABEL_0
+"Outstanding performance by the lead actor. Must watch!",LABEL_1
+"Boring plot with terrible dialogue. Skip this one.",LABEL_0
+"The hotel staff was incredibly helpful and accommodating.",LABEL_1
+"Dirty room and rude staff. Worst hotel experience ever.",LABEL_0
+"This book changed my perspective on life. Brilliant writing.",LABEL_1
+"Poorly written with confusing plot. Couldn't finish it.",LABEL_0
+"Excellent value for money. Fast shipping too!",LABEL_1
+"Overpriced and poor quality. Not worth it.",LABEL_0
+"The concert was an unforgettable experience. Amazing!",LABEL_1
+"Sound quality was terrible and venue was overcrowded.",LABEL_0
+"Great customer support helped resolve my issue quickly.",LABEL_1
+"No response to my complaints. Terrible company.",LABEL_0
+"Love the new features in this software update.",LABEL_1
+"The app keeps crashing and losing my data.",LABEL_0
+"Comfortable seating and great atmosphere at this cafe.",LABEL_1
+"Noisy environment and uncomfortable chairs.",LABEL_0
+"The delivery was prompt and packaging was secure.",LABEL_1
+"Package arrived damaged and three days late.",LABEL_0
+"Impressive battery life and fast charging capability.",LABEL_1
+"Battery dies within hours of light usage.",LABEL_0
+"The user interface is intuitive and well-designed.",LABEL_1
+"Confusing navigation and cluttered layout.",LABEL_0
+"Excellent build quality and attention to detail.",LABEL_1
+"Cheap materials and poor craftsmanship.",LABEL_0
+"The storyline was engaging from start to finish.",LABEL_1
+"Predictable plot with no character development.",LABEL_0
+"Professional service and competitive pricing.",LABEL_1
+"Hidden fees and unprofessional behavior.",LABEL_0
+"The camera quality is exceptional in all lighting conditions.",LABEL_1
+"Blurry photos and poor low-light performance.",LABEL_0
+"Easy installation process with clear instructions.",LABEL_1
+"Complicated setup with no helpful documentation.",LABEL_0
+"The warranty coverage provides excellent peace of mind.",LABEL_1
+"Limited warranty with many exclusions.",LABEL_0
+"Fast processing speed handles multitasking effortlessly.",LABEL_1
+"Slow performance and frequent system freezes.",LABEL_0
+"The design is sleek and modern looking.",LABEL_1
+"Outdated design that looks cheap and plasticky.",LABEL_0
+"Helpful staff went above and beyond expectations.",LABEL_1
+"Rude employees who seemed annoyed by customers.",LABEL_0
+"The food presentation was beautiful and tasted amazing.",LABEL_1
+"Unappetizing appearance and bland flavors.",LABEL_0
+"Great selection of options to choose from.",LABEL_1
+"Very limited choices and nothing appealing.",LABEL_0
+"The location is convenient with easy parking.",LABEL_1
+"Difficult to find with no available parking.",LABEL_0
+"Regular software updates keep improving functionality.",LABEL_1
+"No updates provided and bugs never get fixed.",LABEL_0
+"The screen quality is crisp and vibrant.",LABEL_1
+"Dull display with poor color accuracy.",LABEL_0
+"Responsive customer service resolved issues immediately.",LABEL_1
+"Customer service was unhelpful and dismissive.",LABEL_0
+"The price point offers incredible value.",LABEL_1
+"Extremely overpriced for what you receive.",LABEL_0
+"Durable construction that withstands daily use.",LABEL_1
+"Fragile build quality that breaks easily.",LABEL_0
+"The learning curve is gentle and user-friendly.",LABEL_1
+"Steep learning curve with poor tutorials.",LABEL_0
+"Excellent sound quality with rich bass.",LABEL_1
+"Tinny audio with distorted sound.",LABEL_0
+"The return policy is fair and hassle-free.",LABEL_1
+"Restrictive return policy with hidden conditions.",LABEL_0
+"Great compatibility with all my existing devices.",LABEL_1
+"Compatibility issues with most standard equipment.",LABEL_0
+"The manual is comprehensive and well-organized.",LABEL_1
+"Confusing manual with missing important information.",LABEL_0
+"Impressive range of advanced features included.",LABEL_1
+"Basic features only with many limitations.",LABEL_0
+"The checkout process was smooth and secure.",LABEL_1
+"Complicated checkout with security concerns.",LABEL_0
+"Excellent temperature control and energy efficiency.",LABEL_1
+"Poor temperature regulation and high energy consumption.",LABEL_0
+"The subscription service offers great value.",LABEL_1
+"Overpriced subscription with limited benefits.",LABEL_0
+"Reliable performance day after day.",LABEL_1
+"Inconsistent performance with frequent issues.",LABEL_0
+"The community support is active and helpful.",LABEL_1
+"Dead community with no helpful responses.",LABEL_0
+"Seamless integration with existing workflow.",LABEL_1
+"Difficult integration that disrupts workflow.",LABEL_0
+"The safety features provide excellent protection.",LABEL_1
+"Inadequate safety measures and poor protection.",LABEL_0
+"Quick response time and minimal lag.",LABEL_1
+"Slow response with noticeable delays.",LABEL_0
+"The customization options are extensive and flexible.",LABEL_1
+"Limited customization with rigid constraints.",LABEL_0
+"Professional appearance suitable for business use.",LABEL_1
+"Unprofessional look inappropriate for business.",LABEL_0
+"The training materials are comprehensive and clear.",LABEL_1
+"Poor training materials that are confusing.",LABEL_0
+"Excellent scalability for growing needs.",LABEL_1
+"Poor scalability that limits growth potential.",LABEL_0
+"The backup system is reliable and automatic.",LABEL_1
+"Unreliable backup that frequently fails.",LABEL_0
+"Great accessibility features for all users.",LABEL_1
+"Poor accessibility with many barriers.",LABEL_0
+"The analytics dashboard provides valuable insights.",LABEL_1
+"Confusing analytics with unclear metrics.",LABEL_0
+"Smooth synchronization across all platforms.",LABEL_1
+"Sync issues cause data inconsistencies.",LABEL_0
+"The security measures are robust and comprehensive.",LABEL_1
+"Weak security with multiple vulnerabilities.",LABEL_0
+"Excellent offline functionality when needed.",LABEL_1
+"No offline capability causes major limitations.",LABEL_0
+"The notification system is helpful and not intrusive.",LABEL_1
+"Annoying notifications that can't be disabled.",LABEL_0
+"Great collaboration features for team work.",LABEL_1
+"Poor collaboration tools hinder teamwork.",LABEL_0
+"The search functionality is fast and accurate.",LABEL_1
+"Slow search with irrelevant results.",LABEL_0
+"Excellent data export options in multiple formats.",LABEL_1
+"Limited export options with poor formatting.",LABEL_0
+"The mobile app works flawlessly on all devices.",LABEL_1
+"Mobile app is buggy and crashes frequently.",LABEL_0
+"Great documentation with helpful examples.",LABEL_1
+"Poor documentation with no useful examples.",LABEL_0
+"The reporting features are detailed and customizable.",LABEL_1
+"Basic reporting with no customization options.",LABEL_0
+"This fitness tracker motivates me to stay active daily.",LABEL_1
+"Fitness tracker is inaccurate and uncomfortable to wear.",LABEL_0
+"The online course content is engaging and well-structured.",LABEL_1
+"Course material is outdated and poorly organized.",LABEL_0
+"Exceptional customer loyalty program with great rewards.",LABEL_1
+"Loyalty program offers minimal benefits and expires quickly.",LABEL_0
+"The gaming experience is smooth with stunning graphics.",LABEL_1
+"Game is buggy with poor graphics and frequent crashes.",LABEL_0
+"Excellent network coverage even in remote areas.",LABEL_1
+"Poor signal strength and frequent dropped calls.",LABEL_0
+"The workspace design promotes productivity and collaboration.",LABEL_1
+"Cramped workspace with poor lighting and noise issues.",LABEL_0
+"Outstanding technical documentation with clear examples.",LABEL_1
+"Technical docs are incomplete and hard to follow.",LABEL_0
+"The payment processing is secure and lightning fast.",LABEL_1
+"Payment system is slow and has security vulnerabilities.",LABEL_0
+"Great variety of healthy menu options available.",LABEL_1
+"Limited menu with mostly unhealthy processed foods.",LABEL_0
+"The virtual meeting platform works flawlessly.",LABEL_1
+"Video calls constantly freeze and audio cuts out.",LABEL_0
+"Impressive data analytics capabilities and insights.",LABEL_1
+"Analytics are basic and provide little useful information.",LABEL_0
+"The subscription cancellation process is straightforward.",LABEL_1
+"Impossible to cancel subscription without calling support.",LABEL_0
+"Excellent project management features and workflow.",LABEL_1
+"Project management tools are confusing and inefficient.",LABEL_0
+"The cloud storage sync is reliable and fast.",LABEL_1
+"Files frequently fail to sync and get corrupted.",LABEL_0
+"Outstanding audio quality for music and podcasts.",LABEL_1
+"Audio is muffled with constant static interference.",LABEL_0
+"The learning platform adapts to my pace perfectly.",LABEL_1
+"Learning system is rigid and doesn't accommodate different speeds.",LABEL_0
+"Great inventory management with real-time tracking.",LABEL_1
+"Inventory system is outdated and frequently inaccurate.",LABEL_0
+"The social features enhance the overall experience.",LABEL_1
+"Social aspects are intrusive and poorly implemented.",LABEL_0
+"Excellent fraud protection keeps my account secure.",LABEL_1
+"Weak fraud detection allowed unauthorized transactions.",LABEL_0
+"The dashboard customization options are extensive.",LABEL_1
+"Dashboard is fixed and cannot be personalized.",LABEL_0
+"Outstanding battery optimization extends device life.",LABEL_1
+"Poor battery management drains power unnecessarily.",LABEL_0
+"The API integration is seamless and well-documented.",LABEL_1
+"API is poorly designed with inadequate documentation.",LABEL_0
+"Great multi-language support for global users.",LABEL_1
+"Language support is limited and translations are poor.",LABEL_0
+"The backup and recovery system is robust and reliable.",LABEL_1
+"Backup system frequently fails when you need it most.",LABEL_0
